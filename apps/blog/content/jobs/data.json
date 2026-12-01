@@ -299,13 +299,15 @@
       "id": "seedronix",
       "name": "씨드로닉스",
       "role": "Edge SW Team Leader",
-      "location": "강남 테헤란로",
-      "companyScale": "unknown",
-      "scaleBasis": "현재 자료에 회사 규모를 확정할 근거가 충분하지 않음",
+      "location": "서울 강남구 테헤란로 317, 18층 (연구소; 본사는 울산 남구 매암로 28)",
+      "companyScale": "small",
+      "scaleBasis": "비상장 딥테크 스타트업(2015-12-01 설립). 국민연금 가입자 53명(2026-10). 시리즈 B 150억(2025-03), 시리즈 A 70억(2022-05), 확인된 투자 합계 220억. 2023 매출 10.2억·영업손실 26.1억.",
       "recommendationGrade": "unknown",
-      "gradeBasis": "현재 자료에 추천 등급을 확정할 긍정적 근거가 충분하지 않음",
+      "gradeBasis": "보류(Watch). 강남 테헤란로 연구소로 통근 범위 안. Linux 임베디드·C/C++ 제품화 리드·영상처리로 제품 SW/임베디드 축과 맞닿음. 시리즈 B 150억 딥테크라 검토 가능하나 추정 평균연봉 약 5,712만 원으로 세전 70M 서면 근거 없고, 53명·2023년 영업적자라 당장 지원 대상 아님. 경력 5~15년, 상시채용. 원티드 293520. 기존 스텁(2026-09-28)을 정식 검증해 갱신. 검증일 2026-12-01. 지원 없음.",
       "track": "embedded",
-      "updatedAt": "2026-09-28"
+      "link": "https://www.wanted.co.kr/wd/293520",
+      "verifiedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "ourien-windows-cpp",
@@ -1117,16 +1119,16 @@
     {
       "id": "celtics-tech",
       "name": "셀틱스테크놀로지",
-      "role": "로봇 제어 엔지니어 (검토 제외)",
-      "location": "경기 용인시 처인구",
+      "role": "Robot Controls Engineer (검토 제외)",
+      "location": "경기 용인시 처인구 경안천로 364",
       "companyScale": "small",
       "scaleBasis": "직원 약 12명·매출 약 5.7억 스타트업",
       "recommendationGrade": "unknown",
-      "gradeBasis": "검토 제외. 스택(STM32/Modbus/C#)은 적합하나 규모 미달(약 12명·매출 약 5.7억 스타트업). 원티드 10/08 추천 · 검증일 2026-10-08. 지원 없음.",
+      "gradeBasis": "검토 제외 유지. 스택(STM32/Modbus/C#)은 적합하나 규모 미달(약 12명·매출 약 5.7억). 동일 포지션이 원티드 394578로 재게시됨(기존 332801). 처우 확인 불가. 인크루트·SimplyHired 6,000~10,000만 원 표기는 서면 오퍼가 아니고 하한이 70M 이하. 검증일 2026-12-01. 지원 없음.",
       "track": "embedded",
-      "link": "https://www.wanted.co.kr/wd/332801",
-      "verifiedAt": "2026-10-08",
-      "updatedAt": "2026-10-08"
+      "link": "https://www.wanted.co.kr/wd/394578",
+      "verifiedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
     },
     {
       "id": "hyundai-robotics-lab-joint-robot-sw-verification",
@@ -2091,6 +2093,21 @@
       "deadline": "2027-10-30",
       "verifiedAt": "2026-11-18",
       "updatedAt": "2026-11-18"
+    },
+    {
+      "id": "musma-hw-circuit-dev",
+      "name": "무스마",
+      "role": "HW 회로 개발자 (7년이상) (검토 제외)",
+      "location": "부산시 수영구 망미번영로52번길 3",
+      "companyScale": "small",
+      "scaleBasis": "비상장 중소기업(2017-01-24 설립). 국민연금 가입자 40명(2026-10). 2025 매출 27.2억·영업손실 17억. 2019 TIPS 선정.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 근무지가 부산 수영구로 동탄 기준 통근 범위 밖이다. 직무는 PCB Artwork·BOM·양산 이관 등 HW 회로 개발이라 제품 SW 축과 불일치한다. 소규모(40명)·영업적자, 추정 평균연봉 약 4,711만 원으로 세전 70M 서면 근거 없음. 처우 확인 불가. 경력 7~15년, 마감 2026-12-04. 원티드 382681. 검증일 2026-12-01. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/382681",
+      "deadline": "2026-12-04",
+      "verifiedAt": "2026-12-01",
+      "updatedAt": "2026-12-01"
     }
   ]
 }

@@ -959,15 +959,16 @@
     {
       "id": "nearslab",
       "name": "니어스랩",
-      "role": "드론 임베디드 (검토 제외)",
-      "location": "송파 문정",
+      "role": "[개발부문] 항공 및 로보틱스 엔지니어 (GNC, 경력 7~20년) (검토 제외)",
+      "location": "서울시 송파구 정의로8길 9 AJ빌딩 본관 3층 (송파 문정)",
       "companyScale": "small",
       "scaleBasis": "검증 메모 기준 직원 약 84~90명의 드론 스타트업",
       "recommendationGrade": "unknown",
-      "gradeBasis": "검토 제외. 규모·안정성(직원 약 84~90명, 매출 약 63억 원의 드론 스타트업), 수서 환승 통근 가능. Wanted thread 1a1097830af659bc · 검증일 2026-10-05. 지원 없음.",
+      "gradeBasis": "검토 제외 유지(재조사 없음). 기존 2026-10-05 판단(규모·안정성: 직원 약 84~90명, 매출 약 63억 원의 드론 스타트업. 수서 환승 통근 가능)을 유지하고, 이번 메일의 새 포지션만 반영한다. 역할은 무인기 GNC 아키텍처·C++ 비행제어 통합(경력 7~20년)으로 이전 보드의 '드론 임베디드'와 다른 공고다. 원티드 356279. 동일 직무 7~20년 공고는 career.nearthlab.com/ko/o/213594에도 있다. Wanted message 1a239ac40ff86f05 · 공고 갱신일 2026-12-03. 지원 없음.",
       "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/356279",
       "verifiedAt": "2026-10-05",
-      "updatedAt": "2026-10-05"
+      "updatedAt": "2026-12-03"
     },
     {
       "id": "vaida",
@@ -1274,16 +1275,16 @@
     {
       "id": "cryptolab-embedded-engineer-senior",
       "name": "크립토랩",
-      "role": "Embedded Engineer (Senior) / Secure MPU 시스템 아키텍트 (검토 제외)",
-      "location": "서울 관악구 관악로 98 삼정빌딩 3층(부설연구소) / HQ 서울대 관악 27동",
+      "role": "수석 임베디드 시스템 아키텍트·기술총괄 (검토 제외)",
+      "location": "경기 성남시 수정구 금토로 32, KT판교빌딩 East 6층 5호",
       "companyScale": "small",
       "scaleBasis": "국민연금 약 60명·2025 매출 14.5억",
       "recommendationGrade": "unknown",
-      "gradeBasis": "검토 제외. 통근(관악·신림, GTX 실효 약함). Linux BSP/MPU 스택은 맞으나 Senior·기술총괄 스트레치·대규모 적자(영업손실 ~66억). Wanted thread 1a133006eaa349bf · 검증일 2026-10-13. 지원 없음.",
+      "gradeBasis": "검토 제외 유지(재조사 없음). 기존 2026-10-13 판단 중 통근(관악·신림, GTX 실효 약함) 사유는 이번 공고 근무지가 성남 수정구 금토로 32(KT판교빌딩, 판교·금토 접근권)로 바뀌어 더 이상 해당하지 않는다. Senior·기술총괄 스트레치와 대규모 적자(영업손실 ~66억) 사유는 재조사 없이 유지한다. 스택(임베디드 Linux·보안 펌웨어·보드 통합)은 기존과 같이 맞다. 처우는 회사 내규(랠릿). 원티드 384682. Wanted message 1a239ac40ff86f05 · 공고 갱신일 2026-12-03. 지원 없음.",
       "track": "embedded",
-      "link": "https://www.cryptolab.co.kr/",
+      "link": "https://www.wanted.co.kr/wd/384682",
       "verifiedAt": "2026-10-13",
-      "updatedAt": "2026-10-13"
+      "updatedAt": "2026-12-03"
     },
     {
       "id": "etaelectronics-fw-engineer-7y",
@@ -2091,6 +2092,77 @@
       "deadline": "2027-10-30",
       "verifiedAt": "2026-11-18",
       "updatedAt": "2026-11-18"
+    },
+    {
+      "id": "cmes-robotics-system-sw",
+      "name": "씨메스로보틱스",
+      "role": "시스템 소프트웨어 엔지니어",
+      "location": "서울 강남구 도산대로 318, 7층 1,2호 8층 1,2호 (논현동, SB타워)",
+      "companyScale": "small",
+      "scaleBasis": "코스닥 상장(종목코드 475400, 2024-10 기술특례 IPO). 2025년 사업보고서 기준 직원 183명·1인 평균 급여 5,426만 원(OpenDART, salary.classup.io/company/475400). 국민연금 가입자 201명(2026-10, THE VC·오픈비즈데이터). 2014-08-28 설립, 대표 이성호. 시리즈 B 300억(2022, SKT 등), 쿠팡 전략적 투자(2024-04), 확인된 누적 투자 약 309억. 연결 매출 2025년 130.6억·영업손실 184.1억, 2026년 3분기 누적 매출 200.2억·영업손실 129.4억(FilingsToday, DART 인용).",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "보류(Watch). 통근은 강남 도산대로(논현)로 동탄 기준 강남권에 해당해 통과. 코스닥 상장·직원 183~201명이라 규모는 중소 상장사 수준이고, 역할은 Linux·C++/Python 기반 비전·로봇 설비 제어 Application SW 아키텍처·IPC·장비 연동이라 제품 SW 축과 맞다. 다만 2025 사업보고서 1인 평균 급여 5,426만 원(남성 평균 5,800만)은 세전 70M 하드바를 넘는 서면 근거가 아니고, 공고에도 처우가 없으며, 기술특례 상장 후에도 대규모 영업적자가 이어진다. 근무 형태는 계약직 3개월 수습 뒤 평가로 정규직 전환(수습 기간 급여 100%). 원티드 경력 5~15년, 마감 2026-12-31. 원티드 401211. 출처: wanted.co.kr/wd/401211, cmesrobotics.ai, filingstoday.com/kr/company/475400, salary.classup.io/company/475400, openbizdata.com/cmesrobotics, thevc.kr/cmesrobotics. Wanted message 1a239ac40ff86f05 · 검증일 2026-12-03. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/401211",
+      "deadline": "2026-12-31",
+      "verifiedAt": "2026-12-03",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "hybee-application-engineer",
+      "name": "하이비",
+      "role": "Application Engineer 2년 이상 (검토 제외)",
+      "location": "서울 서초구 언남길 15-3, 신성빌딩 2층 (양재동)",
+      "companyScale": "small",
+      "scaleBasis": "비상장 벤처(2015-07-07 설립, 대표 이용환, 사업자 245-86-00117). 국민연금 가입자 7명(2026-09, 청구스), 잡코리아 사원수 6명, 고용보험 상시근로자 5명. 2025 매출 5억 1,772만 원·영업손실 3억 4,820만 원, 자본 총계 −8억 9,560만 원(금융위원회 기업재무정보, 청구스 인용).",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 근무지는 서초 양재라 통근 범위 안이다. 그러나 국민연금 7명 규모의 초소형 벤처이고, 2025년 매출 약 5억·영업적자·자본잠식이라 안정 상향 기준에 미달한다. 역할은 IoT API 개발·응용 지원·모듈 성능 검증으로 제품 SW 리드와는 거리가 있다. 공고 처우는 없고, NICE 예상 평균 연봉은 3,000만~5,000만 원 미만, 잡트렌드 영업직 추정 약 4,980만 원으로 세전 70M 서면 근거가 없다. 원티드 379737, 상시채용으로 보인다. 출처: wanted.co.kr/wd/379737, jobkorea.co.kr/Recruit/Co_Read/C/hybee8413, biz.chungoose.kr/2458600117, hybees.com. Wanted message 1a239ac40ff86f05 · 검증일 2026-12-03. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/379737",
+      "verifiedAt": "2026-12-03",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "ictk-hw-verification",
+      "name": "아이씨티케이",
+      "role": "HW 검증팀 (검토 제외)",
+      "location": "서울 강남대로84길 16, 제이스타워 14F",
+      "companyScale": "unknown",
+      "scaleBasis": "기검증 메모 기준(재조사 없음). 기존 레코드 ictk-device-auth-agent와 동일 회사.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 기검증 회사(2026-09-22). 기존 포지션 '디바이스용 인증 Agent 및 보안 기능 개발'(ictk-device-auth-agent, 조건부 C)은 그대로 둔다. 이번 공고는 칩 하드웨어 검증, 보안 하드웨어 서브시스템 검증, PCB 회로 설계·검증환경 구성이라 제품 SW·임베디드 개발 축과 불일치한다. 근무지는 강남 제이스타워로 통근 범위 안. 회사 규모·연봉은 재조사하지 않음. 원티드 383202. Wanted message 1a239ac40ff86f05 · 검증일 2026-12-03. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/383202",
+      "verifiedAt": "2026-12-03",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "holiday-robotics-functional-safety-embedded",
+      "name": "홀리데이로보틱스",
+      "role": "기능안전 임베디드 엔지니어",
+      "location": "서울 강남구 논현로85길 70, 4층",
+      "companyScale": "small",
+      "scaleBasis": "비상장 스타트업(2024-03 설립). 국민연금 가입자 71명(2026-09, 벤처로그·볼타). 시리즈 A 1,550억(2026-07, 스마트투데이). 추정 평균연봉 약 7,285만(연봉도감, 국민연금 고지액 역산·상한 영향 가능). 개인 서면 처우는 미확인. 2026-11-24 검증 메모를 재사용(재조사 없음).",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "관심(Watch) 유지(재조사 없음). 2026-11-24에 같은 회사의 SW 기능안전 엔지니어(원티드 399387, PR #57)를 보류로 판단했고, 이번 메일은 다른 공고(기능안전 임베디드 엔지니어, 원티드 380385)다. 근무지는 동일하게 강남 논현로85길. 업무는 Safety MCU 기반 기능안전 제어보드 HW·Embedded SW, CAN-FD/EtherCAT/FSoE, 진단·검증이라 임베디드 적합도는 이전 SW 인증 포지션보다 높다. 규모·연봉 근거는 재조사하지 않았고, 공개 추정 평균연봉 약 7,285만은 있으나 개인 서면 세전 70M은 미확인. Wanted message 1a239ac40ff86f05 · 공고 확인일 2026-12-03. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/380385",
+      "verifiedAt": "2026-11-24",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "drimaes-embedded-sw-verification",
+      "name": "드림에이스",
+      "role": "임베디드 소프트웨어 개발자 (검토 제외)",
+      "location": "서울 서초구 서초대로60길 25, 2층 (실근무 서울 삼성동 고객사 파견)",
+      "companyScale": "small",
+      "scaleBasis": "임직원 약 24명(2026-06, 데모데이), 매출 약 51억(원티드 공시 인용), 2016 설립 IVI 스타트업, 본사 대구 달성군",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외 유지(재조사 없음). 기존 2026-11-26 판단(삼성동 고객사 파견, 차량 제어기 SW·검증·수평전개, 약 24명 규모로 안정 상향 미충족, 통근은 강남권)을 유지한다. 이번 메일 제목은 '임베디드 소프트웨어 개발자'이나 업무는 제어기 SW 개발/수평전개/개발자 검증이고 실근무는 여전히 삼성동 파견이다. 링크를 원티드 374414로 갱신(이전 upsert는 demoday.co.kr/recruits/40339). Wanted message 1a239ac40ff86f05 · 공고 갱신일 2026-12-03. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/374414",
+      "verifiedAt": "2026-11-26",
+      "updatedAt": "2026-12-03"
     }
   ]
 }

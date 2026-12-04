@@ -985,15 +985,16 @@
     {
       "id": "soulart",
       "name": "소울아트",
-      "role": "VR (검토 제외)",
+      "role": "System Software Engineer (Embedded AI) (검토 제외)",
       "location": "서울 중구",
       "companyScale": "small",
       "scaleBasis": "검증 메모 기준 2025년 설립 VR 스타트업",
       "recommendationGrade": "unknown",
-      "gradeBasis": "검토 제외. 통근·규모(2025년 설립 VR 스타트업). Wanted thread 1a1097830af659bc · 검증일 2026-10-05. 지원 없음.",
+      "gradeBasis": "검토 제외 유지(재조사 없음). 기존 2026-10-05 판단(통근·규모: 2025년 설립 VR 스타트업)을 유지한다. 이번 공고 제목은 System Software Engineer (Embedded AI)이나 회사 판정은 재조사하지 않았다. 원티드 350980, 신입 이상, 상시채용. Wanted message 1a23f74a7fc16739 · 공고 갱신일 2026-12-04. 지원 없음.",
       "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/350980",
       "verifiedAt": "2026-10-05",
-      "updatedAt": "2026-10-05"
+      "updatedAt": "2026-12-04"
     },
     {
       "id": "tsnlab",
@@ -1187,17 +1188,16 @@
     {
       "id": "tmap-mobility-map-sdk",
       "name": "티맵모빌리티",
-      "role": "Map SDK Engineer (검토 제외)",
+      "role": "Client Engineer (Android) – TMAP AUTO 개발 (검토 제외)",
       "location": "서울 중구 충무로 15 SK-C타워 7–9층",
       "companyScale": "unknown",
       "scaleBasis": "검증 메모 기준 SK 계열·인원 약 336~347명 (규모 등급 표기 없음)",
       "recommendationGrade": "unknown",
-      "gradeBasis": "검토 제외. 스택 불일치: C++ OpenGL ES·지도 렌더링·Android/iOS/Linux SDK 필수로 GIS/그래픽스 축이라 MCU/WPF/임베디드 Linux와 거리(차량·임베디드는 우대일 뿐 주축 아님). 평균연봉 시그널 약 6.4~7.4천만, Blind 종합 3.1·문화 2.8·경영 2.2. 통근은 GTX-A 수서 환승으로 OK. Wanted thread 1a12d783ac871339 · 검증일 2026-10-12. 지원 없음.",
+      "gradeBasis": "검토 제외 유지(재조사 없음). 기존 판단은 Map SDK(C++ OpenGL·Android/iOS) 스택 불일치였다. 이번 공고도 Android 클라이언트(TMAP AUTO)라 제품 임베디드·펌웨어 축과 여전히 다르다. 원티드 399666, 경력 5년 이상, 상시채용. 기존 링크(R262168, 마감 2026-12-31)는 다른 포지션일 수 있어 이번 공고 링크로 교체한다. Wanted message 1a23f74a7fc16739 · 공고 갱신일 2026-12-04. 지원 없음.",
       "track": "embedded",
-      "link": "https://www.skcareers.com/Recruit/Detail/R262168",
-      "deadline": "2026-12-31",
+      "link": "https://www.wanted.co.kr/wd/399666",
       "verifiedAt": "2026-10-12",
-      "updatedAt": "2026-10-12"
+      "updatedAt": "2026-12-04"
     },
     {
       "id": "kdx-ap-architect",
@@ -1445,17 +1445,17 @@
     {
       "id": "withpoints-3d-engine",
       "name": "위드포인츠",
-      "role": "3D 코어엔진 개발자(선임급, 서울/대전) · 3D Vision Application 개발자(책임급, 대전) (검토 제외)",
+      "role": "3D Vision Core 개발자(책임급, 서울) · 3D 비전·로봇 솔루션 SW(선임~책임, 대전) · 제조 현장 학습 플랫폼 AI(선임~책임, 대전 본사/서울 오피스) (검토 제외)",
       "location": "서울 마포구 마포대로 122 프론트원 / 대전 유성구 국제과학11로 8",
       "companyScale": "small",
       "scaleBasis": "원티드 고용보험 약 19명·사람인 국민연금 약 24명·매출 약 12~13억",
       "recommendationGrade": "unknown",
-      "gradeBasis": "검토 제외. 통근 범위 밖(마포·대전) + 스택 불일치(포인트클라우드·3D 기하 알고리즘, Modern C++) + 소규모. 2019 설립 3D Vision·로봇 자동화(WENECT), 원티드 평균연봉 약 5,056만. Wanted thread 1a15182d51178232 · 검증일 2026-10-19. 지원 없음.",
+      "gradeBasis": "검토 제외 유지(재조사 없음). 기존 판단(통근 범위 밖: 마포·대전, 스택 불일치: 포인트클라우드·3D 기하·Modern C++, 소규모, 원티드 평균연봉 약 5,056만)을 유지한다. 이번 메일 4건은 원티드 400028(서울 3D Vision Core), 400024(서울 오피스 AI), 400023(대전 3D 비전·로봇 SW), 400007(대전 본사 AI)이고 마감은 2026-12-13이다. 서울 오피스도 기존 기록의 마포 프론트원과 다른 주소라는 근거는 메일에 없다. Wanted message 1a23f74a7fc16739 · 공고 갱신일 2026-12-04. 지원 없음.",
       "track": "embedded",
-      "link": "https://www.wanted.co.kr/company/38509",
-      "deadline": "2026-10-31",
+      "link": "https://www.wanted.co.kr/wd/400028",
+      "deadline": "2026-12-13",
       "verifiedAt": "2026-10-19",
-      "updatedAt": "2026-10-19"
+      "updatedAt": "2026-12-04"
     },
     {
       "id": "ing-robotics-amr-sw",
@@ -1654,10 +1654,11 @@
       "companyScale": "small",
       "scaleBasis": "2026-09-21 검증 메모 기준 인원 약 150~180명, 매출 약 217~239억",
       "recommendationGrade": "unknown",
-      "gradeBasis": "롤 단위 스킵. 회사는 2026-09-21 기검증(서초 통근 통과, 연봉 시그널 Band B~C 경계, Blind 급여복지 2.6)으로 재조사 안 함. 신규 롤은 보안 제품 리눅스 시스템·서버 개발로 커리어 축(MCU·임베디드 Linux·WPF)과 어긋남. Wanted thread 1a1759e67dc1b332 · 롤 기록 2026-10-26. 지원 없음. 공고 개별 URL 미확보(원티드 트래킹/홈 링크 제외).",
+      "gradeBasis": "롤 단위 스킵 유지(재조사 없음). 회사는 2026-09-21 기검증(서초 통근 통과, 연봉 시그널 Band B~C 경계, Blind 급여복지 2.6). 이 롤은 2026-10-26에 보안 제품 리눅스 시스템·서버 개발로 커리어 축과 어긋난다고 스킵했고, 이번 메일은 같은 제목의 공고다. 원티드 링크만 393669로 보강한다. Wanted message 1a23f74a7fc16739 · 링크 갱신일 2026-12-04. 지원 없음.",
       "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/393669",
       "verifiedAt": "2026-09-21",
-      "updatedAt": "2026-10-26"
+      "updatedAt": "2026-12-04"
     },
     {
       "id": "nextchip-soc-embedded-sw",
@@ -2091,6 +2092,64 @@
       "deadline": "2027-10-30",
       "verifiedAt": "2026-11-18",
       "updatedAt": "2026-11-18"
+    },
+    {
+      "id": "hanwha-systems-defense-application-sw",
+      "name": "한화시스템",
+      "role": "[한화시스템/방산] Application SW",
+      "location": "경기 (공고는 시만 표기. 방산 경기 사업장은 판교 판교역로 188, 용인 처인구 남사읍 경기동로 491-23)",
+      "companyScale": "large",
+      "scaleBasis": "한화그룹 계열, 코스피 상장(272210). 2025년 사업보고서 기준 직원 4,855명, 1인 평균 급여 1억 758만 원(연간 급여 총액 5,222억 9,400만 원÷4,855명, 임원 제외·성과급 포함). 방산 부문 남성 1인 평균 급여 1억 1,300만 원(사업보고서 113백만 원). 출처: OpenDART 2025 사업보고서, kbizin.com/company/272210, kind.krx.co.kr 2025 사업보고서.",
+      "recommendationGrade": "B",
+      "gradeBasis": "조건부(중). Apply는 아님(Watch에 가깝다). 대기업 계열 상장사이고 2025 사업보고서 1인 평균 급여 1억 758만 원으로 세전 70M 하드바 서면 신호는 있다. 통근은 메일이 '경기'만 적어 확정할 수 없으나, 한화시스템 방산의 경기 사업장인 판교(분당구 판교역로 188)와 용인 남사(처인구 남사읍 경기동로 491-23)는 둘 다 동탄 기준 통근권이다(구미·서울 중구는 이 공고 표기와 다름). 역할은 Windows/Linux 응용 SW, 무인체계(UGV·드론) 응용, C/C++/C#이며 MFC/WPF가 우대라 제품 SW 축과 맞닿아 있다. 다만 자격요건에 Multi-Agent/Autonomous Systems, DDS/ROS2/gRPC, 경로계획·미션 플래닝이 있어 갭이 있고, 개인 서면 오퍼는 공고에 없다. 경력 5년 이상, 마감 2026-12-13. 원티드 399463. 출처: wanted.co.kr/wd/399463, zighang.com/recruitment/f48e9e20-88c9-46c9-80e1-a42f5de6f8c9, hanwhasystems.com/kr/company/sites.do. Wanted message 1a23f74a7fc16739 · 검증일 2026-12-04. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/399463",
+      "deadline": "2026-12-13",
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-04"
+    },
+    {
+      "id": "somansa-edr-cpp",
+      "name": "소만사",
+      "role": "EDR 보안에이전트 C++개발자 (검토 제외)",
+      "location": "경기 성남시 수정구 금토로 59, 판교 제2테크노밸리 소만사 사옥",
+      "companyScale": "small",
+      "scaleBasis": "비상장 강소기업(1997 설립). 원티드 기업정보: 인원 395명·평균연봉 6,004만·매출 653억 1,860만 원(wanted.co.kr/company/2297). 국민연금 추정 직원 387명·추정 평균연봉 5,495만 원(2026-09, slacker). 고용보험 404명. 회사 소개는 매출 570억·사원 360명·22년 연속 흑자·무차입 경영(원티드 공고 문구). 중견기업 지정이나 상장 근거는 확인하지 못함.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 근무지는 성남 수정구 금토로 59(판교 제2테크노밸리)로 동탄 통근권이다. 약 390~400명·흑자 강소라 안정성은 있으나, 중견·상장·대기업 계열은 아니다. 역할은 Privacy-i EDR 행위 분석 엔진·Modern C++·Windows/Linux 시스템 프로그래밍이라 보안 엔드포인트 SW이지, MCU 펌웨어·임베디드 리눅스 제품·WPF 장비 SW 축과 다르다(이스트시큐리티 리눅스 C/C++ 롤 스킵과 같은 계열). 원티드 평균연봉 6,004만·국민연금 추정 5,495만으로 세전 70M 서면 근거가 없고, 공고에도 처우가 없다. 경력 1년 이상, 마감 2026-12-19. 원티드 400440. 출처: wanted.co.kr/wd/400440, wanted.co.kr/company/2297, jobkorea.co.kr/Recruit/GI_Read/50093203, somansa.com. Wanted message 1a23f74a7fc16739 · 검증일 2026-12-04. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/400440",
+      "deadline": "2026-12-19",
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-04"
+    },
+    {
+      "id": "bnsr-glass-sow",
+      "name": "비엔에스알",
+      "role": "반도체 글라스 SOW 개발팀 (검토 제외)",
+      "location": "경기 수원시 권선구 산업로156번길 88-60 (고색동)",
+      "companyScale": "small",
+      "scaleBasis": "비상장 중소기업(2022-06-10 설립, 대표 최경훈). 국민연금 59명(사람인·잡트렌드). 매출 41억 315만 원(사람인, NICE 인용). 홈페이지 bnsr.co.kr.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 근무지 수원 권선 고색동은 동탄 통근권이다. 그러나 직원 59명·2022년 설립 중소라 중견·상장·안정 상향 기준에 미달한다. 직무는 글라스 SOW 개발이지만 실제 업무는 LCD/글라스 Dry Etch·증착·3.5세대 패널 핸들링·공정 최적화로, 임베디드·펌웨어·시스템 SW가 아니다. 잡트렌드 추정 평균연봉 4,556만·10년+ 추정 상한 약 6,013만으로 세전 70M 서면 근거가 없고, 공고 처우는 경력 협의이다. 경력 5~11년, 상시채용. 원티드 396122. 출처: wanted.co.kr/wd/396122, jobs-trend.com/company/8Kc10BsILXC, saramin.co.kr 기업정보, bnsr.co.kr. Wanted message 1a23f74a7fc16739 · 검증일 2026-12-04. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/396122",
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-04"
+    },
+    {
+      "id": "motifdrive-world-model-sim",
+      "name": "모티프드라이브",
+      "role": "[World Model] Research Engineer, Closed-loop Simulation (검토 제외)",
+      "location": "서울 강남구 영동대로112길 42, 3층 (본사는 충남 천안 불당, 이 공고 근무지는 서울 오피스)",
+      "companyScale": "small",
+      "scaleBasis": "비상장 스타트업(2024 설립, 대표 조석환). 국민연금 가입자 38명(2026-10, THE VC·오픈비즈데이터). Pre-A 65억(2026-10, 플래텀; MYSC·토니인베스트먼트·케이런벤처스·BSK인베스트먼트 등). Global TIPS 선정. 법인 본사는 천안 서북구 불당36길 63 충남지식산업센터.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 이 공고 근무지는 서울 강남구 영동대로112길 42, 3층이라 강남권 통근은 통과한다(본사 천안은 이 포지션의 근무지가 아니다). 다만 직원 38명·Pre-A 65억의 초기 스타트업이라 중견·상장·'잘 펀딩된 스타트업'의 총보상 확실성 기준에 미달한다. 역할은 World Model 기반 뉴럴 시뮬레이터·closed-loop 평가·RL post-training으로 연구/시뮬레이션이지, 제품 임베디드·펌웨어·시스템 SW가 아니다. 오픈비즈데이터 추정 평균연봉 약 5,729만 원이고 공고 처우는 없으며, 스톡옵션은 현금 70M 하드바 근거가 아니다. 메일은 경력 3년 이상, 데모데이 공고는 5년 이상이라고 적혀 있다. 원티드 399872. 출처: wanted.co.kr/wd/399872, demoday.co.kr/recruits/44156, platum.kr/archives/296212, thevc.kr/motifdrive, motifdrive.com. Wanted message 1a23f74a7fc16739 · 검증일 2026-12-04. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/399872",
+      "verifiedAt": "2026-12-04",
+      "updatedAt": "2026-12-04"
     }
   ]
 }

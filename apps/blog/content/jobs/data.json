@@ -261,12 +261,12 @@
       "companyScale": "unknown",
       "scaleBasis": "현재 자료에 회사 규모를 확정할 근거가 충분하지 않음",
       "recommendationGrade": "B",
-      "gradeBasis": "기존 데이터의 명시적 긍정 추천 문구를 근거로 한 추천(조건부 후보 유지, 선별 지원: 모빌진·설계툴·AUTOSAR 한정). 신규 포지션 'Embedded SW Platform Developer – 클래식 오토사 툴 개발'(mobilgene C Studio/RTE Generator, 강남 테헤란로 510 루첸타워)은 기존 선별 지원 범위에 해당. 원티드 398512·공식 career o/245062 생존 확인, 마감 2026-11-26. Wanted thread 1a1f1a63bbd32059 · 검증일 2026-11-19. 지원 없음.",
+      "gradeBasis": "기존 데이터의 명시적 긍정 추천 문구를 근거로 한 추천(조건부 후보 유지, 선별 지원: 모빌진·설계툴·AUTOSAR 한정). 포지션 'Embedded SW Platform Developer – 클래식 오토사 툴 개발'(mobilgene C Studio/RTE Generator, 강남 테헤란로 510 루첸타워, 원티드 398512·공식 career o/245062)은 기존 선별 지원 범위에 해당. 마감은 2026-11-26에서 2026-12-28 14:59로 연장된 것을 공식 채용사이트에서 확인(2026-12-07). 같은 메일의 [EnIT] IT PM - Robot Integration PM(원티드 401901, 마감 2026-12-28, 강남 대치 루첸타워)은 로봇 SI PM이라 선별 범위 밖이며 이 레코드의 역할·등급은 바꾸지 않는다. Wanted thread 1a1f1a63bbd32059 · 검증일 2026-11-19. 마감 갱신 Wanted message 1a24dea594705b9e · 2026-12-07. 지원 없음.",
       "track": "embedded",
       "link": "https://www.wanted.co.kr/wd/398512",
-      "deadline": "2026-11-26",
+      "deadline": "2026-12-28",
       "verifiedAt": "2026-11-19",
-      "updatedAt": "2026-11-19"
+      "updatedAt": "2026-12-07"
     },
     {
       "id": "apsystem",
@@ -2091,6 +2091,50 @@
       "deadline": "2027-10-30",
       "verifiedAt": "2026-11-18",
       "updatedAt": "2026-11-18"
+    },
+    {
+      "id": "hurotics-sqa",
+      "name": "휴로틱스",
+      "role": "[제품개발본부] SQA 소프트웨어 품질 담당자 (검토 제외)",
+      "location": "서울 용산구 원효로90길 11, 용산더프라임 업무동 13층",
+      "companyScale": "small",
+      "scaleBasis": "비상장 스타트업(2022-07-19 설립, 대표 이기욱, 사업자 765-88-02573). 국민연금 가입자 43명(2026-10, 볼타). 기사 기준 임직원 약 47명. 2026-10 시리즈 A 250억(에이티넘인베스트먼트 리드, 대웅·네이버·롯데 등 SI 합류), 누적 투자 335억 돌파. 사람인 공시성 재무: 2025년 매출 2억 2,608만 원·영업손실 20억 5,830만 원(2024 매출 2,380만 원). 원티드 기업정보 평균연봉 5,882만 원, 매출액 표기는 2,380만 원(2024 수치와 일치).",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 근무지는 용산 원효로1가(용산더프라임)라 GTX-A 서울역 접근으로 통근은 통과 가능성이 있다. 시리즈 A 250억·누적 335억이라 펀딩 규모는 초기 Pre-A보다 크다. 다만 이번 메일의 포지션은 제품 SW 개발이 아니라 SQA(MCU 펌웨어·안드로이드 앱 검증, IEC 62304·식약처 밸리데이션 문서)이고, 원티드 평균연봉 5,882만 원은 세전 70M 하드바를 넘는 서면 근거가 아니며 공고에도 처우가 없다. 직원 43명·2025 매출 2.3억·대규모 영업적자라 총보상 확실성도 약하다. 상시채용, 메일 경력 3년 이상(그리팅 본문은 SW 품질·테스트 3년 이상). 원티드 398211. 출처: wanted.co.kr/wd/398211, wanted.co.kr/company/47416, huroticsrecruit.career.greetinghr.com/ko/o/244695, hurotics.com, newswire.co.kr/newsRead.php?no=1044825, saramin.co.kr 휴로틱스 2025 재무, bolta.io/biz/7658802573. Wanted message 1a24dea594705b9e · 검증일 2026-12-07. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/398211",
+      "verifiedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "clonix-dev-team-lead",
+      "name": "클로닉스",
+      "role": "개발 팀장 (Development Team Lead) (검토 제외)",
+      "location": "경기 안양시 동안구 엘에스로116번길 91, 금정역3차 SKV1센터 721호 (호계동)",
+      "companyScale": "small",
+      "scaleBasis": "비상장 중소기업(2004 설립, CLONIX). 백업·보안·삭제 솔루션(WinClon, DiskClon) 및 카지노 리조트·키오스크 확장. 원티드 기업정보 기준 국민연금 가입 20명·고용보험 16명, 매출 26억 4,487만 원, 평균연봉 5,852만 원. 검색 스니펫에는 평균연봉 5,491만 원·인원 17명으로 나온 시점도 있다.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 11/10에 제외한 클루닉스(Clunix, GPU/HPC)와 다른 회사다. 역할은 HW/SW 결합 제품의 개발 팀장으로 C/C++·C#·시리얼 통신이 있어 스택 일부는 맞다. 다만 국민연금 20명 규모의 비상장 중소라 중견·상장·대기업 계열이 아니고, 유사 규모 수평 이동에 해당한다. 원티드 평균연봉 5,852만 원은 세전 70M 하드바를 넘는 서면 근거가 아니며 공고 처우는 내규·면접 후 결정이다. 안양 동안 금정역은 명시 통근권(화성·수원·용인·의왕·판교·분당·강남·GTX-A)에 없고, 인접 군포는 2026-11-10 클레로보틱스에서 범위 밖으로 본 바 있다. 원티드 본문 마감 2026-12-30(잡코리아·직행 일부는 2026-11-30로 남아 있음. 이번 판정은 원티드 401402 기준). 경력 8~16년. 출처: wanted.co.kr/wd/401402, wanted.co.kr/company/29165, zighang.com/recruitment/cf0122b5-2d1f-4198-a558-7d06dd59a111, jobkorea GI_Read/50271454. Wanted message 1a24dea594705b9e · 검증일 2026-12-07. 지원 없음.",
+      "track": "windows",
+      "link": "https://www.wanted.co.kr/wd/401402",
+      "deadline": "2026-12-30",
+      "verifiedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "lotte-innovate-k7-is-software",
+      "name": "롯데이노베이트",
+      "role": "[롯데이노베이트] Software (K-7 IS팀) (검토 제외)",
+      "location": "서울 강동구 (공식 롯데그룹 채용 공고. 본사는 서울 금천구 가산디지털2로 179 롯데센터. 원티드·데모데이 일부는 본사 주소를 근무지로 표기)",
+      "companyScale": "large",
+      "scaleBasis": "롯데그룹 계열, 코스피 상장(286940). 2025 사업보고서 기준 직원 2,887명(정규직 2,749·기간제 138), 1인 평균 급여 7,997만 원(연간 급여총액 2,308억 6,900만 원÷2,887명, 등기임원 제외). 출처: atsview.com/salary/286940 (2025 사업보고서 인용), recruit.lotte.co.kr 계열사 소개.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 회사 규모(대기업 계열 상장, 직원 2,887명)와 2025 사업보고서 1인 평균 급여 7,997만 원은 세전 70M 하드바 서면 신호는 된다. 다만 공식 공고는 2026년 12월 신입사원 채용 일반전형(GL 1)이고, 응시 자격은 2027년 2월 입사 가능한 학사 학위 취득자·취득 예정자다. 메일의 '경력 년 이상'·일부 신디케이션의 '경력 5년 이상'은 공식 공고와 다르다. 업무는 계열사 IS 운영(데이터 변경·프로그램 개발/테스트·장애 대응·계정/권한·고객 문의)이라 MCU 펌웨어·임베디드 리눅스·WPF 제품 SW 축과 다르다. 공식 근무지는 서울 강동구로, 동탄 기준 강남권·GTX-A 권역에 못 미친다. 접수 마감 2026-12-14 18:00. 원티드 401800. 출처: recruit.lotte.co.kr/apply/announcement/detail/22001982, wanted.co.kr/wd/401800, demoday.co.kr/recruits/45585, atsview.com/salary/286940. Wanted message 1a24dea594705b9e · 검증일 2026-12-07. 지원 없음.",
+      "track": "windows",
+      "link": "https://www.wanted.co.kr/wd/401800",
+      "deadline": "2026-12-14",
+      "verifiedAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
     }
   ]
 }

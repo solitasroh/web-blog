@@ -2091,6 +2091,48 @@
       "deadline": "2027-10-30",
       "verifiedAt": "2026-11-18",
       "updatedAt": "2026-11-18"
+    },
+    {
+      "id": "rainbow-robotics-realtime-os-sw",
+      "name": "레인보우로보틱스",
+      "role": "실시간 운영시스템 개발 SW (검토 제외)",
+      "location": "세종특별자치시 집현중앙3로 8 (본사)",
+      "companyScale": "small",
+      "scaleBasis": "코스닥 상장(277810, 2021-02 상장, 2011-02 설립). 삼성전자가 2025-03-12부터 지분 35.00% 최대주주이나 공정위 계열 편입 유예로 반기보고서상 중소기업·벤처기업 지위 유지(중견기업 미해당). 2025 사업보고서 직원 161명, 1인 평균 급여 4,152만 원(평균 근속 2.6년). 2025 연결 매출 341억·영업손실 24.8억. 2026 3분기 말 직원 247명(사말아). 원티드 기업정보 평균연봉 5,229만 원·인원 247명. 출처: kind.krx 반기보고서(2026-08-14), samara.kr/company/01261644, filingstoday.com/kr/company/277810, wanted.co.kr/company/26431.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 근무지 세종(집현중앙3로 8)으로 동탄 기준 남부 경기 통근권 밖이다. 같은 회사의 기존 레코드 rainbow-robotics-welding-control(원티드 395162, 2026-10-30)과 같은 사유다. 보상도 근거가 약하다: 2025 사업보고서 1인 평균 급여 4,152만 원, 원티드 평균연봉 5,229만 원으로 세전 70M 하드바 서면 근거가 없고, 공고 연봉은 면접 후 협의다. 삼성전자가 최대주주(35%)이나 계열 편입 유예 상태라 대기업 계열로 보기 어렵고, 규모는 161~247명이다. 역할은 AP 기반 개방형 실시간 운영체제 개발과 MiPi·Ethernet 통신 드라이버 개발로 시스템 SW·드라이버 축은 맞지만, 필수가 석사 학위 이상·유관 경력 5년 이상이다. 원티드 마감 표기 없음(상시, confirm 2026-12-03). 원티드 401737. 출처: wanted.co.kr/wd/401737, wanted.co.kr/company/26431, kind.krx 반기보고서(2026-08-14), samara.kr/company/01261644. Wanted Gmail thread/message 1a25dbf77c09195e · 검증일 2026-12-10. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/401737",
+      "verifiedAt": "2026-12-10",
+      "updatedAt": "2026-12-10"
+    },
+    {
+      "id": "swm-vehicle-telematics-sw",
+      "name": "에스더블유엠",
+      "role": "차량 텔레매틱스 SW 개발 (검토 제외)",
+      "location": "경기 안양시 동안구 시민대로327번길 24 (관양동, 더프라임빌딩) 4층",
+      "companyScale": "small",
+      "scaleBasis": "비상장 중소기업(2005 설립, SWM.ai). 자동차 전장 SW·자율주행(강남 로보택시 운영). 국민연금 가입자 194명(2026-10). 2025 매출 129억 6,472만 원·영업손실 71억 1,100만 원. 원티드 기업정보 평균연봉 5,661만 원, 인크루트 평균연봉 6,117만 원. 2026-12-08 검증 메모(PR #63 swm-autosar-controller-dev)를 재사용했다. 출처: wanted.co.kr/company/31482, biz.chungoose.kr/1298184542, incruit.com/company/1690795996.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 직원 194명 비상장 중소이고 2025 영업손실 71억이라 중견·상장·대기업 계열에 해당하지 않는다. 평균연봉 5,661만 원(원티드)·6,117만 원(인크루트)으로 세전 70M 서면 근거가 없고, 공고 급여는 면접 후 결정, 수습 3개월 급여 90%다. 근무지 안양 평촌(관양동)은 명시 통근권 목록에 없다(12/08 396694와 같은 사유). 역할은 Qualcomm SA415M/SA515M 기반 RF Bring-up·LTE/5G 모뎀 BSP(Linux·Bootloader·Device Driver)·모뎀 프로토콜·글로벌 통신 인증으로, 필수가 'Qualcomm 기반 4G/5G 모뎀 개발 경험'인 통신 모뎀 전문 포지션이라 MCU 펌웨어·제품 SW 경력과 거리가 있다. 경력 3년 이상 실무 롤이다. 원티드 마감 표기 없음(상시, confirm 2026-11-05). 원티드 396692. 출처: wanted.co.kr/wd/396692. Wanted Gmail thread/message 1a25dbf77c09195e · 검증일 2026-12-10. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/396692",
+      "verifiedAt": "2026-12-10",
+      "updatedAt": "2026-12-10"
+    },
+    {
+      "id": "holiday-robotics-hw-firmware",
+      "name": "홀리데이로보틱스",
+      "role": "[HW] 펌웨어 엔지니어 (Firmware Engineer) (관심 Watch, 조건부 약)",
+      "location": "서울 강남구 논현로85길 70, 4층",
+      "companyScale": "small",
+      "scaleBasis": "비상장 스타트업(2024-03 설립, 대표 송기영·수아랩 창업자). 산업용 휴머노이드 FRIDAY. 시리즈 A 1,550억 원(2026-07, 누적 약 1,725억). 국민연금 가입자 74명(2026-10, 벤처로그·THE VC). 원티드 기업정보 평균연봉 5,932만 원·인원 74명('연봉상위2~5%' 태그). 이전 메모의 연봉도감 추정 평균연봉 약 7,285만 원과 출처 불일치. 개인 서면 처우 미확인. 출처: news1.kr 2026-07-13·2026-08-23, venturelog.kr, thevc.kr/holidayrobotics, wanted.co.kr/company/55786.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "관심(Watch), 조건부-약. 역할 핏은 좋다: 모터 드라이브·센서·전원 보드의 MCU 펌웨어, 보드 브링업, 보드 간·상위 제어기 통신(CAN/UART/SPI/I2C), 부트로더·펌웨어 업데이트·보드 검사 도구 개발로 K10·STM32 MCU FW 경력과 직접 맞는다(우대 BLDC FOC·EtherCAT·RTOS). 근무지 강남 논현은 강남권으로 통근권에 든다. 시리즈 A 1,550억으로 잘 펀딩된 도전적 스타트업 예외에 해당할 수 있으나, 보상 신호가 약하다: 원티드 평균연봉 5,932만 원(연봉도감 추정 7,285만 원과 불일치), 공고 처우 없음이라 개인 세전 70M 서면 근거가 없다. 직원 74명 비상장 스타트업으로 안정적 상향 고용주도 아니다. 같은 회사 기능안전 롤(PR #57·#60, main 미반영)과 같은 Watch 수준으로 둔다. 경력 5~15년. 원티드 마감 표기 없음(상시, confirm 2026-11-20). 원티드 399371. 출처: wanted.co.kr/wd/399371, wanted.co.kr/company/55786. Wanted Gmail thread/message 1a25dbf77c09195e · 검증일 2026-12-10. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/399371",
+      "verifiedAt": "2026-12-10",
+      "updatedAt": "2026-12-10"
     }
   ]
 }

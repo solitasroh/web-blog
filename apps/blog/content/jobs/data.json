@@ -2091,6 +2091,34 @@
       "deadline": "2027-10-30",
       "verifiedAt": "2026-11-18",
       "updatedAt": "2026-11-18"
+    },
+    {
+      "id": "riibotics-embedded-control-engineer",
+      "name": "리보틱스",
+      "role": "Embedded Control Engineer (검토 제외)",
+      "location": "경기 시흥시 배곧2로 82, 104호 (서울대 시흥캠퍼스 미래모빌리티연구동). 공고상 시흥 연구소 또는 서울 강남구 테헤란로 217 오렌지플래닛 2층 중 선택 가능",
+      "companyScale": "small",
+      "scaleBasis": "비상장 초기 스타트업(2024-02 팀로보틱스로 설립, 2025-03 리보틱스로 사명 변경, 대표 정진용·백승민). 산업용 자율주행 로봇 지게차 솔루션. 국민연금 가입자 12명(2026-10, THE VC·유니콘팩토리), 원티드 기업정보 인원 12명·평균연봉 5,643만 원·50명 이하 태그. 2024 시드 투자 수억 원 규모(매쉬업벤처스 리드·서울대기술지주 참여, 이데일리 2024-10-17), 딥테크 팁스 R&D 선정(잡플래닛 기업소개). 출처: wanted.co.kr/company/48354, thevc.kr/riibotics, mashupventures.co/portfolio/riibotics, edaily.co.kr 2024-10-17, jobplanet.co.kr/companies/475401, unicornfactory.co.kr.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 역할 핏은 좋다: Linux 기반 하위 제어 SW·HAL, CAN·CANopen·EtherCAT·Modbus TCP·IO-Link 필드버스, CiA 402 드라이브 제어, PID, PLC(IEC 61131-3 ST) 연동으로 임베디드 Linux·산업 통신 축과 맞는다(경력 3년 이상, C/C++ 필수). 그러나 직원 12명·시드 단계 초기 스타트업이라 중견·상장·대기업 계열의 안정 상향이 아니고 잘 펀딩된 스타트업 예외에도 해당하지 않는다. 원티드 평균연봉 5,643만 원, 공고 처우 없음이라 세전 70M 서면 근거가 없다. 메인 근무지 시흥 배곧은 명시 통근권 목록에 없고 12/03·12/08 스캔에서도 시흥으로 스킵했다. 다만 공고가 서울 강남 테헤란로 오렌지플래닛 오피스 선택을 허용하므로 통근은 선택에 따라 달라질 수 있다(통근 시간은 측정하지 않음). 상시채용(원티드 마감 없음, confirm 2026-06-10). 원티드 367465. 출처: wanted.co.kr/wd/367465 및 위 회사 출처. Wanted Gmail thread/message 1a27775bfc36125b · 검증일 2026-12-15. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/367465",
+      "verifiedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "shinsungtech-firmware-developer",
+      "name": "신성테크",
+      "role": "펌웨어 개발자 (검토 제외)",
+      "location": "광주 광산구 진곡산단중앙로 42, 정문",
+      "companyScale": "small",
+      "scaleBasis": "비상장 중소기업(2003-09 설립, 대표 임은섭). 자동차부품 제조(인크루트·광주형일자리). 직원 42~49명(국민연금 42명, 광주형일자리 2025 기준 49명), 2025 매출 107억 4,086만 원·순이익 3억 7,179만 원. 평균연봉 원티드 3,888만 원, 인크루트 3,915만 원, 국민연금 추정 약 3,692만(2026-09)~3,774만 원(2026-07). 원티드 기업정보의 소재지 표기는 서울 송파구이나 공고 근무지·인크루트 주소는 광주 광산구. 출처: wanted.co.kr/company/13774, incruit.com/companies/159888, gwangjujob.org 인증기업, yeonbongdogam.com, wooayeonbong.wooahouse.com.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 근무지 광주 광산구로 동탄 기준 남부 경기 통근권 밖이다. 직원 40여 명 비상장 중소라 안정 상향 고용주가 아니고, 평균연봉 약 3,700~3,900만 원으로 세전 70M 근거가 없다. 역할은 STM32 MCU FW·FreeRTOS·BLE/Wi-Fi·임베디드 Linux BSP로 스택 핏은 좋으나(경력 3년 이상) 통근·규모·보상 모두 기준 미달이다. 상시채용(원티드 마감 없음, confirm 2026-06-23). 원티드 370243. 출처: wanted.co.kr/wd/370243 및 위 회사 출처. Wanted Gmail thread/message 1a27775bfc36125b · 검증일 2026-12-15. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/370243",
+      "verifiedAt": "2026-12-15",
+      "updatedAt": "2026-12-15"
     }
   ]
 }

@@ -2091,6 +2091,34 @@
       "deadline": "2027-10-30",
       "verifiedAt": "2026-11-18",
       "updatedAt": "2026-11-18"
+    },
+    {
+      "id": "uvify-windows-drone-ops-sw",
+      "name": "유비파이",
+      "role": "sw 엔지니어 — Windows 기반 군집 드론쇼 운영 SW (검토 제외)",
+      "location": "서울 관악구 남부순환로 1933, 7층",
+      "companyScale": "small",
+      "scaleBasis": "비상장 드론 스타트업(2014-03 설립, 대표 임현). 군집비행·드론 라이트쇼 플랫폼, 국방 드론으로 확장 계획. 국민연금 가입자 77명(2026-10, THE VC·벤처로그), 원티드 기업정보 인원 77명·평균연봉 5,470만 원. 2024 매출 약 97억 원·영업이익 약 9.9억 원(벤처로그, 금융위원회 별도). 2026-02 시리즈B 600억 원(크릿벤처스·NXC, 한국일보·ZDNet 2026-02-25), THE VC는 2026-06 시리즈B에 네이버 참여로 기록. 투자사 크릿벤처스는 '이미 흑자'라고 언급(머니투데이 2026-02-28). 출처: wanted.co.kr/company/31660, thevc.kr/uvify, venturelog.kr, hankookilbo.com 2026-02-25, zdnet.co.kr 2026-02-25, mt.co.kr 2026-02-28.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 역할 핏은 좋다: 대규모 군집 드론쇼용 Windows 기반 운영 SW 개발·유지보수, C#/.NET 제어·지원 도구, 빌드·배포·릴리즈(CI/CD·패키징), 설치·서비스·로그·크래시 분석, 글로벌 현장 기술 지원이며 우대에 .NET 8·WPF·WinForms, C++/CMake가 있어 Windows 제품 SW 축과 맞는다(경력 5~11년). 시리즈B 600억 원·흑자 언급이 있는 펀딩 스타트업이다. 그러나 근무지 관악구 남부순환로는 명시 통근권 밖이고, 기존 보드도 같은 관악구 남부순환로의 망고부스트(PR #65)와 크립토랩(2026-10-13)을 관악 통근으로 제외했다. 원티드 평균연봉 5,470만 원, 공고 처우 없음이라 세전 70M 서면 근거가 없다. 직원 77명 비상장 스타트업이라 중견·상장·대기업 계열 안정성 기준에서도 약하다. 09/16 로컬 조사에서도 Watch(저우선)로만 기록됐다. 상시채용(원티드 마감 없음, confirm 2026-07-02). 원티드 372321. 출처: wanted.co.kr/wd/372321 및 위 회사 출처. Wanted Gmail thread/message 1a281ceca0b69cad · 검증일 2026-12-17. 지원 없음.",
+      "track": "windows",
+      "link": "https://www.wanted.co.kr/wd/372321",
+      "verifiedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
+    },
+    {
+      "id": "sierritec-embedded-linux-bsp",
+      "name": "시에리텍",
+      "role": "Embedded Linux 개발자 — 모뎀 BSP (검토 제외)",
+      "location": "서울 강서구 마곡중앙2로 15, 902호 (마곡테크노타워)",
+      "companyScale": "small",
+      "scaleBasis": "비상장 중소기업(2024-09-25 설립, 대표 정성수). 시스템 소프트웨어 개발·공급업, 임베디드 SW 기반 커넥티드카·자율주행 등, 회사 소개에 LG이노텍 전장 SW 프로젝트 수행 기재. 국민연금 사원 11~12명, 매출액 6억 8,317만 원(사람인, 2026-11-28 갱신), 고용보험 상시근로자 6명(청구스 2026-12-03). 원티드 기업정보는 업력 2년만 표시하고 인원·평균연봉 없음. 출처: wanted.co.kr/company/55580, saramin.co.kr 기업정보, biz.chungoose.kr/4248103463, wanted.co.kr/wd/390226 회사 소개.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 역할은 모뎀 칩 BSP(Board Bring-up·Bootloader·Crash Dump), 드라이버(UART·SPI·I2C·PCIe·USB·HSIC), 전력·발열 관리, 커널·RTOS 포팅으로 임베디드 Linux 축과 맞는다(경력 2년 이상, 해외출장 가능자). 그러나 근무지 강서 마곡은 명시 통근권 밖이다(기존 로컬 조사도 마곡을 통근 비허용·예외적 핏일 때만으로 기록). 직원 10여 명·2024 설립 소규모라 안정 상향 고용주가 아니다. 원티드 평균연봉 정보 없음, 제3자 추정 평균 약 6,316만 원(잡 트렌드, 추정치)이라 세전 70M 근거가 없다. 상시채용(원티드 마감 없음, confirm 2026-10-02). 원티드 390226. 출처: wanted.co.kr/wd/390226 및 위 회사 출처. Wanted Gmail thread/message 1a281ceca0b69cad · 검증일 2026-12-17. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/390226",
+      "verifiedAt": "2026-12-17",
+      "updatedAt": "2026-12-17"
     }
   ]
 }

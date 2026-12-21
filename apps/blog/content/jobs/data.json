@@ -2633,6 +2633,34 @@
       "link": "https://www.wanted.co.kr/wd/370243",
       "verifiedAt": "2026-12-15",
       "updatedAt": "2026-12-15"
+    },
+    {
+      "id": "synapsoft-sw-developer-team-lead",
+      "name": "사이냅소프트",
+      "role": "SW 개발자(Software engineer) — 팀장급 (검토 제외)",
+      "location": "서울특별시 강서구 마곡중앙4로 62, 사이냅소프트 R&D센터",
+      "companyScale": "small",
+      "scaleBasis": "코스닥 상장(466410, 2024-11-19 상장, 2000-07 설립, 대표 전경헌). 문서 필터·뷰어·웹 에디터·클라우드 오피스·AI OCR 등 Document AI 솔루션. 2025 사업보고서 기준 직원 87명, 1인 평균 급여 5,369만 원, 매출 약 134.7억 원·영업이익 약 46.7억 원. 원티드 기업정보 인원 80명·평균연봉 5,233만 원. 출처: synapsoft.co.kr 제26기 사업보고서(2026-03-23 제출), filingstoday.com/kr/company/466410, allinfo.today, todaystk.kr, wanted.co.kr/company/3239.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 근무지 강서 마곡은 명시 통근권 밖이다(기존 보드 sierritec-embedded-linux-bsp도 마곡을 통근권 밖으로 판단). 코스닥 상장·흑자 기업이지만 업무는 배치 부서에 따라 AI Agent·LLM(Agentic RAG, 프롬프트, 파인튜닝) 또는 Linux·Windows·C/C++ 기반 문서 AI 솔루션 개발이고, 팀장급으로 프로젝트 관리·아키텍처 설계, 클라우드(AWS) 서비스 개발을 요구한다(경력 8~16년). C/C++ 문서 처리 일부가 겹칠 뿐 임베디드·제품 SW 축과는 거리가 있다. 공시 1인 평균 급여 5,369만 원, 원티드 평균연봉 5,233만 원, 공고 처우 없음이라 세전 70M 서면 근거가 없다. 상시채용(원티드 마감 없음, confirm 2026-12-14). 원티드 377515. 출처: wanted.co.kr/wd/377515 및 위 회사 출처. Wanted Gmail thread/message 1a295f6ab0996510 · 검증일 2026-12-21. 지원 없음.",
+      "track": "windows",
+      "link": "https://www.wanted.co.kr/wd/377515",
+      "verifiedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "flover-software-developer",
+      "name": "플로버",
+      "role": "Software Developer — FLOWARE 자율주행·SDV 검증 SW (검토 제외)",
+      "location": "경기 성남시 중원구 갈마치로288번길 14, SK V1타워 B동 1256호 (상대원동)",
+      "companyScale": "small",
+      "scaleBasis": "비상장 초기 스타트업(2026-01-02 설립, 대표 임동현). 자율주행·SDV 검증·시뮬레이션(XIL, 디지털 트윈, 시나리오 검증) SW 'Floware'와 검증 엔지니어링 서비스. 국민연금 가입자 4명(2026-10, THE VC·사람인), 원티드 기업정보 인원 4명·평균연봉 4,862만 원. 2026-04 시드 투자(베이스벤처스 참여, 금액 비공개), 초기창업패키지 선정. 출처: wanted.co.kr/company/57950, thevc.kr/flover-1, saramin.co.kr 기업정보, flover.co.kr/about.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 근무지 성남 중원구 상대원은 기존 보드가 '성남 중원(분당 인접) 통근권'으로 본 곳이라(huons-meditech-medical-device-fw) 통근은 가능한 편이다. 업무는 FLOWARE 제품 개발(시험 환경 시스템 연동, 검증 자동화, AI 기반 검증 모듈), C/C++/Rust 중 하나 이상, 크로스플랫폼 개발(경력 3년 이상)로 제품 SW 핏은 부분적이다. 그러나 직원 4명·2026년 설립 시드 단계 초기 스타트업이라 중견·상장·대기업 계열의 안정 상향이 아니고 잘 펀딩된 스타트업 예외에도 해당하지 않는다. 원티드 평균연봉 4,862만 원, 공고 처우 없음이라 세전 70M 서면 근거가 없다. 상시채용(원티드 마감 없음). 원티드 403565. 출처: wanted.co.kr/wd/403565 및 위 회사 출처. Wanted Gmail thread/message 1a295f6ab0996510 · 검증일 2026-12-21. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/403565",
+      "verifiedAt": "2026-12-21",
+      "updatedAt": "2026-12-21"
     }
   ]
 }

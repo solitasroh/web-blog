@@ -2661,6 +2661,20 @@
       "link": "https://www.wanted.co.kr/wd/403565",
       "verifiedAt": "2026-12-21",
       "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "cheongsong-automation-control-engineer",
+      "name": "청송산업기계",
+      "role": "자동화 제어 엔지니어 (검토 제외)",
+      "location": "경남 김해시 대동면 감천길 62-129, 청송산업기계",
+      "companyScale": "small",
+      "scaleBasis": "비상장 중소기업(1991-01 청송산업 설립, 2002-12 ㈜청송산업기계로 법인전환, 브랜드 KOWELD). 조선·플랜트용 자동용접 캐리지·EGW·SAW·파이프 자동용접 장비 제조, 이노비즈 인증. 국민연금 가입자 23명(2026-10, 청구스), 원티드 기업정보 인원 23명·평균연봉 5,179만 원. 2023 매출 약 57.4억 원·영업이익 약 12.9억 원(금융위원회 기업재무정보), 사람인·캐치 매출 약 63억 원(2025). 출처: wanted.co.kr/company/57483, biz.chungoose.kr/6068178644, biz.webify.kr/company/6068178644, saramin.co.kr 기업정보, catch.co.kr, koweld.co.kr 연혁.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 근무지 경남 김해 대동면으로 동탄 기준 남부 경기 통근권 밖이다. 직원 20여 명 비상장 중소기업이라 중견·상장·대기업 계열의 안정 상향이 아니고, 유사 수준 중소로의 이동에 가깝다. 원티드 평균연봉 5,179만 원, 공고 처우 없음이라 세전 70M 서면 근거가 없다. 업무는 자동용접 장비 제어 시스템·센서 인터페이스·모터 제어·통신 프로토콜 개발과 현장 시운전이며 우대에 STM32·CAN·RS-485·C/C++가 있어 MCU 제어 핏은 있으나(경력 5년 이상, 연구소 소속), 통근·규모·보상 기준을 충족하지 못한다. 채용시 마감(원티드 마감 없음, confirm 2026-06-09). 원티드 367100. 출처: wanted.co.kr/wd/367100 및 위 회사 출처. Wanted Gmail thread/message 1a29b8bad6b7f9ef · 검증일 2026-12-22. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/367100",
+      "verifiedAt": "2026-12-22",
+      "updatedAt": "2026-12-22"
     }
   ]
 }

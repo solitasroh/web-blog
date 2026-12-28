@@ -2661,6 +2661,34 @@
       "link": "https://www.wanted.co.kr/wd/403565",
       "verifiedAt": "2026-12-21",
       "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "superplace-founding-engineer",
+      "name": "슈퍼플레이스",
+      "role": "Founding Engineer (검토 제외)",
+      "location": "서울 서초구 강남대로 373, 8층",
+      "companyScale": "small",
+      "scaleBasis": "비상장 중소·초기 스타트업(2023-01 설립, 대표 김의준, THE VC 기준 한국계 중소기업). 출입통제·무인매장 공간 운영 플랫폼. 원티드 기업정보: 인원 2명, 고용보험 가입 사원수 2명, 업력 3년, 태그 50명이하·설립3년이하·스톡옵션, 평균연봉·매출액 표기 없음. 공고는 시드 투자 유치 및 중기부 TIPS 추천 확정, 유료 고객 130곳. 출처: wanted.co.kr/company/59579, wanted.co.kr/wd/403134, thevc.kr/superplace.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 근무지는 서울 서초구 강남대로 373(강남역)이라 강남권 통근은 통과한다. 다만 원티드 인원 2명·고용보험 2명의 2023년 설립 시드 단계 초기 스타트업이라 중견·상장·대기업 계열의 안정 상향이 아니고, 잘 펀딩된 스타트업의 총보상 확실성에도 못 미친다. 역할은 제어기·생체인증·IoT 허브 하드웨어와 통합 운영 OS, 공간운영 AI 에이전트를 함께 만드는 창업 멤버 Founding Engineer로, 하드웨어·펌웨어 접점은 있으나 제품 SW/MCU FW 단일 축이라기보다 풀스택·AI 에이전트·현장 운영이다. 공고 표기 연봉은 4,000만~7,000만 원 + 스톡옵션이며, 상한 7,000만 원은 세전 7,000만 원 초과가 아니고 스톡옵션은 현금 총보상 근거가 아니다. 서면 오퍼도 없다. 신입 이상, 상시채용. 원티드 403134. 출처: wanted.co.kr/wd/403134, wanted.co.kr/company/59579. Wanted Gmail thread/message 1a2b9fa22411135d · 검증일 2026-12-28. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/403134",
+      "verifiedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
+    },
+    {
+      "id": "infinisolution-windows-system-agent",
+      "name": "인피니솔루션",
+      "role": "Windows System Agent Developer (C++/C#) (검토 제외)",
+      "location": "서울 영등포구 선유로 114, 양평자이비즈타워 805호",
+      "companyScale": "small",
+      "scaleBasis": "비상장 중소기업(2019-08-30 드림인텍 ECM사업부에서 독립분사, 주식회사). ECM·문서중앙화·매체제어 등 응용 소프트웨어. 원티드 기업정보: 인원 22명, 고용보험 가입 사원수 15명, 매출액 56억 2,783만 원, 평균연봉 5,852만 원, 태그 50명이하·설립4~9년. 기업정보 소재지는 서울 마포구, 이 공고 근무지는 영등포구 선유로. 출처: wanted.co.kr/company/37982, wanted.co.kr/wd/404266.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "검토 제외. 근무지는 서울 영등포구 선유로 114(양평동)로, 기존 판단에서 영등포·여의도는 GTX 실효 접근이 없어 통근 필터 밖으로 본 바 있다. 인원 22명·고용보험 15명·매출 약 56억의 비상장 중소라 중견·상장·대기업 계열의 안정 상향이 아니고 유사 수준 중소 이동에 가깝다. 역할은 Windows 10/11 PC 설치형 Agent, 파일시스템 통제, 문서중앙화·ECM 연동, 가상 드라이브, 저장·반출 통제이며 C++/C# Windows 시스템 프로그래밍이다. Windows 시스템 연동과는 일부 겹치나 보안·ECM Agent 제품이고 MCU FW·임베디드 Linux·WPF 장비 SW 축과는 다르다. 원티드 평균연봉 5,852만 원, 공고 처우 없음이라 세전 70M 서면 근거가 없다. 경력 5년 이상, 상시채용. 원티드 404266. 출처: wanted.co.kr/wd/404266, wanted.co.kr/company/37982. Wanted Gmail thread/message 1a2b9fa22411135d · 검증일 2026-12-28. 지원 없음.",
+      "track": "windows",
+      "link": "https://www.wanted.co.kr/wd/404266",
+      "verifiedAt": "2026-12-28",
+      "updatedAt": "2026-12-28"
     }
   ]
 }

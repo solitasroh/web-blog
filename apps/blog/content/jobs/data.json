@@ -2661,6 +2661,20 @@
       "link": "https://www.wanted.co.kr/wd/403565",
       "verifiedAt": "2026-12-21",
       "updatedAt": "2026-12-21"
+    },
+    {
+      "id": "wellysis-wearable-medical-fw",
+      "name": "웰리시스",
+      "role": "Firmware 개발자 (관심 Watch, 조건부 약)",
+      "location": "서울특별시 강남구 테헤란로 425 신일빌딩 8층",
+      "companyScale": "small",
+      "scaleBasis": "비상장 디지털 헬스케어 스타트업(2019-04-29 설립, 삼성SDS 스핀오프, 대표 전영협, 잡코리아 기업구분 벤처기업). 웨어러블 심전도 패치 S-Patch. 원티드 기업정보: 인원 28명(국민연금 기준, 2026-12-04 갱신), 고용보험 가입 사원수 19명, 업력 7년, 태그 50명이하·설립4~9년·누적투자100억이상·연봉상위2~5%, 평균연봉·매출액 비공개. 리멤버·THE VC 직원 28명, 잡코리아 사원수 25명(2026). THE VC 비상장, 2025-12 Series C(프리IPO) 약 172억, 누적 투자 약 370억(2026-12). 팜이데일리(2026-01-03): 프리IPO 180억, 누적 392억, 기존 FI 삼성벤처투자 등. 잡코리아(NICE) 2025 매출 27억 3천만원, 영업이익 -34억 5천만원, 당기순이익 -99억 7천만원. 팜이데일리는 같은 해 매출을 40억으로 적어 출처가 다르다. 출처: wanted.co.kr/company/16267, wanted.co.kr/wd/335324, thevc.kr/wellysis, career.rememberapp.co.kr/job/company/2342279, m.jobkorea.co.kr/Recruit/Co_Read/C/31942829, pharm.edaily.co.kr/News/Read?newsId=01548166645314112.",
+      "recommendationGrade": "unknown",
+      "gradeBasis": "관심(Watch), 조건부-약. 근무지는 서울 강남구 테헤란로 425 신일빌딩 8층(삼성동)이라 강남권 통근은 통과한다. 역할 핏은 좋다: 웨어러블 의료기기 펌웨어, 센서·통신 모듈 간 데이터 전송 패킷 설계, 전력 소모 효율화, BLE 기반 모바일 통신 프로토콜 설계·연동, 시험·인증·양산 기술문서로 MCU FW·C/C++ 임베디드 축과 직접 맞는다(요건 C/C++ 펌웨어 경력 7년 이상, SPI·UART·I2C, 신호처리·Digital Filter). 2019년 삼성SDS 스핀오프이고 누적 투자 약 370억~392억의 프리IPO 단계라 잘 펀딩된 스타트업 예외로 검토할 수는 있으나, 인원 28명·2025년 영업손실 약 34.5억의 비상장 스타트업이라 중견·상장·대기업 계열의 안정 상향은 아니다. 보상은 리멤버 평균연봉 6,994만 원(전년 대비 +437만 원)으로 7,000만 원에 못 미치고, 원티드 평균연봉은 비공개, 공고 연봉 표기도 없다(baseSalary 0). 원티드 태그 '연봉상위2~5%'는 금액 근거가 아니며, 세전 7,000만 원 초과 서면 근거가 없다. 경력 7~30년, 상시채용, 공고 상태 active. 원티드 335324. 출처: wanted.co.kr/wd/335324, wanted.co.kr/company/16267, career.rememberapp.co.kr/job/company/2342279. Wanted Gmail thread/message 1a2bf9dbe0e608c7 · 검증일 2026-12-29. 지원 없음.",
+      "track": "embedded",
+      "link": "https://www.wanted.co.kr/wd/335324",
+      "verifiedAt": "2026-12-29",
+      "updatedAt": "2026-12-29"
     }
   ]
 }
